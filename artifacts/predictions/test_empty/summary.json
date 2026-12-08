@@ -1,0 +1,18 @@
+{
+  "protocol": "outputs/artifacts/predictions/protocol_empty_test.json",
+  "results": [
+    {
+      "input_path": "dataset/raw/images/images/Abyssinian_100.jpg",
+      "status": "ok",
+      "error_message": "",
+      "width": 394,
+      "height": 500,
+      "foreground_pixels": 0,
+      "total_pixels": 197000,
+      "foreground_ratio": 0.0,
+      "mask_path": "outputs/artifacts/predictions/test_empty/Abyssinian_100_mask.png",
+      "overlay_path": "outputs/artifacts/predictions/test_empty/Abyssinian_100_overlay.png",
+      "latency_ms": 164.47
+    }
+  ]
+}

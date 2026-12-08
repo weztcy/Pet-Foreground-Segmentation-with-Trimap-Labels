@@ -1,0 +1,95 @@
+sample_id,source,issue_type,decision,reason
+Abyssinian_100,dataset/raw/images/images/Abyssinian_100.mat,non_jpg_in_images_dir,excluded_non_image,Non-JPG file (.mat) found in raw images directory
+Abyssinian_101,dataset/raw/images/images/Abyssinian_101.mat,non_jpg_in_images_dir,excluded_non_image,Non-JPG file (.mat) found in raw images directory
+Abyssinian_102,dataset/raw/images/images/Abyssinian_102.mat,non_jpg_in_images_dir,excluded_non_image,Non-JPG file (.mat) found in raw images directory
+Abyssinian_17,dataset/raw/images/images/Abyssinian_17.jpg,exif_orientation_non_1,kept_raw_pixel_order,EXIF orientation=0; raw OpenCV pixel layout matches trimap dimensions
+Abyssinian_34,dataset/raw/images/images/Abyssinian_34.jpg,invalid_file_signature,excluded,"Signature check failed (jpg_ok=False, png_ok=True)"
+Abyssinian_5,dataset/raw/images/images/Abyssinian_5.jpg,invalid_file_signature,excluded,"Signature check failed (jpg_ok=False, png_ok=True)"
+Abyssinian_75,dataset/raw/images/images/Abyssinian_75.jpg,exif_orientation_non_1,kept_raw_pixel_order,EXIF orientation=0; raw OpenCV pixel layout matches trimap dimensions
+Abyssinian_82,dataset/raw/images/images/Abyssinian_82.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Bengal_201,dataset/raw/images/images/Bengal_201.jpg,exif_orientation_non_1,kept_raw_pixel_order,EXIF orientation=0; raw OpenCV pixel layout matches trimap dimensions
+Bombay_11,dataset/raw/images/images/Bombay_11.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Bombay_189,dataset/raw/images/images/Bombay_189.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Bombay_190,dataset/raw/images/images/Bombay_190.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Bombay_192,dataset/raw/images/images/Bombay_192.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Bombay_203,dataset/raw/images/images/Bombay_203.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Bombay_206,dataset/raw/images/images/Bombay_206.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Bombay_209,dataset/raw/images/images/Bombay_209.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Bombay_210,dataset/raw/images/images/Bombay_210.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Bombay_217,dataset/raw/images/images/Bombay_217.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Bombay_22,dataset/raw/images/images/Bombay_22.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Bombay_220,dataset/raw/images/images/Bombay_220.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Bombay_32,dataset/raw/images/images/Bombay_32.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Bombay_69,dataset/raw/images/images/Bombay_69.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Bombay_85,dataset/raw/images/images/Bombay_85.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Bombay_92,dataset/raw/images/images/Bombay_92.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Bombay_99,dataset/raw/images/images/Bombay_99.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Egyptian_Mau_10,dataset/raw/images/images/Egyptian_Mau_10.jpg,exif_orientation_non_1,kept_raw_pixel_order,EXIF orientation=0; raw OpenCV pixel layout matches trimap dimensions
+Egyptian_Mau_129,dataset/raw/images/images/Egyptian_Mau_129.jpg,grayscale_image_converted,repaired_to_rgb,Single-channel grayscale image converted to 3-channel RGB
+Egyptian_Mau_129,dataset/raw/annotations/annotations/trimaps/Egyptian_Mau_129.png,zero_fg_or_bg_pixels,kept_with_zero_denom_guard,"fg_pixels=0, bg_pixels=97175, valid_pixels=97175"
+Egyptian_Mau_129,dataset/raw/images/images/Egyptian_Mau_129.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Egyptian_Mau_139,dataset/raw/images/images/Egyptian_Mau_139.jpg,invalid_file_signature,excluded,"Signature check failed (jpg_ok=False, png_ok=True)"
+Egyptian_Mau_14,dataset/raw/images/images/Egyptian_Mau_14.jpg,invalid_file_signature,excluded,"Signature check failed (jpg_ok=False, png_ok=True)"
+Egyptian_Mau_145,dataset/raw/images/images/Egyptian_Mau_145.jpg,invalid_file_signature,excluded,"Signature check failed (jpg_ok=False, png_ok=True)"
+Egyptian_Mau_156,dataset/raw/images/images/Egyptian_Mau_156.jpg,invalid_file_signature,excluded,"Signature check failed (jpg_ok=False, png_ok=True)"
+Egyptian_Mau_162,dataset/raw/annotations/annotations/trimaps/Egyptian_Mau_162.png,zero_fg_or_bg_pixels,kept_with_zero_denom_guard,"fg_pixels=0, bg_pixels=7990272, valid_pixels=7990272"
+Egyptian_Mau_165,dataset/raw/annotations/annotations/trimaps/Egyptian_Mau_165.png,zero_fg_or_bg_pixels,kept_with_zero_denom_guard,"fg_pixels=0, bg_pixels=4915200, valid_pixels=4915200"
+Egyptian_Mau_167,dataset/raw/images/images/Egyptian_Mau_167.jpg,invalid_file_signature,excluded,"Signature check failed (jpg_ok=False, png_ok=True)"
+Egyptian_Mau_177,dataset/raw/images/images/Egyptian_Mau_177.jpg,invalid_file_signature,excluded,"Signature check failed (jpg_ok=False, png_ok=True)"
+Egyptian_Mau_183,dataset/raw/images/images/Egyptian_Mau_183.jpg,exif_orientation_non_1,kept_raw_pixel_order,EXIF orientation=0; raw OpenCV pixel layout matches trimap dimensions
+Egyptian_Mau_183,dataset/raw/images/images/Egyptian_Mau_183.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Egyptian_Mau_186,dataset/raw/images/images/Egyptian_Mau_186.jpg,invalid_file_signature,excluded,"Signature check failed (jpg_ok=False, png_ok=True)"
+Egyptian_Mau_191,dataset/raw/images/images/Egyptian_Mau_191.jpg,invalid_file_signature,excluded,"Signature check failed (jpg_ok=False, png_ok=True)"
+Egyptian_Mau_196,dataset/raw/annotations/annotations/trimaps/Egyptian_Mau_196.png,zero_fg_or_bg_pixels,kept_with_zero_denom_guard,"fg_pixels=0, bg_pixels=4914916, valid_pixels=4914916"
+Egyptian_Mau_20,dataset/raw/annotations/annotations/trimaps/Egyptian_Mau_20.png,zero_fg_or_bg_pixels,kept_with_zero_denom_guard,"fg_pixels=0, bg_pixels=3110400, valid_pixels=3110400"
+Egyptian_Mau_202,dataset/raw/images/images/Egyptian_Mau_202.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Egyptian_Mau_41,dataset/raw/images/images/Egyptian_Mau_41.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Egyptian_Mau_71,dataset/raw/images/images/Egyptian_Mau_71.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+Persian_259,dataset/raw/annotations/annotations/trimaps/Persian_259.png,zero_fg_or_bg_pixels,kept_with_zero_denom_guard,"fg_pixels=0, bg_pixels=165910, valid_pixels=165910"
+Siamese_203,dataset/raw/images/images/Siamese_203.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+boxer_82,dataset/raw/images/images/boxer_82.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+english_cocker_spaniel_162,dataset/raw/images/images/english_cocker_spaniel_162.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+english_cocker_spaniel_163,dataset/raw/images/images/english_cocker_spaniel_163.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+english_cocker_spaniel_164,dataset/raw/images/images/english_cocker_spaniel_164.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+english_cocker_spaniel_179,dataset/raw/images/images/english_cocker_spaniel_179.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+japanese_chin_199,dataset/raw/annotations/annotations/trimaps/japanese_chin_199.png,zero_fg_or_bg_pixels,kept_with_zero_denom_guard,"fg_pixels=0, bg_pixels=187500, valid_pixels=187500"
+keeshond_59,dataset/raw/images/images/keeshond_59.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+keeshond_7,dataset/raw/annotations/annotations/trimaps/keeshond_7.png,zero_fg_or_bg_pixels,kept_with_zero_denom_guard,"fg_pixels=0, bg_pixels=166500, valid_pixels=166500"
+leonberger_18,dataset/raw/annotations/annotations/trimaps/leonberger_18.png,zero_fg_or_bg_pixels,kept_with_zero_denom_guard,"fg_pixels=0, bg_pixels=131500, valid_pixels=131500"
+miniature_pinscher_14,dataset/raw/annotations/annotations/trimaps/miniature_pinscher_14.png,zero_fg_or_bg_pixels,kept_with_zero_denom_guard,"fg_pixels=0, bg_pixels=187500, valid_pixels=187500"
+newfoundland_152,dataset/raw/images/images/newfoundland_152.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+newfoundland_153,dataset/raw/images/images/newfoundland_153.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+newfoundland_154,dataset/raw/images/images/newfoundland_154.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+newfoundland_155,dataset/raw/images/images/newfoundland_155.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+saint_bernard_108,dataset/raw/annotations/annotations/trimaps/saint_bernard_108.png,zero_fg_or_bg_pixels,kept_with_zero_denom_guard,"fg_pixels=0, bg_pixels=166500, valid_pixels=166500"
+saint_bernard_15,dataset/raw/annotations/annotations/trimaps/saint_bernard_15.png,zero_fg_or_bg_pixels,kept_with_zero_denom_guard,"fg_pixels=0, bg_pixels=187500, valid_pixels=187500"
+saint_bernard_60,dataset/raw/annotations/annotations/trimaps/saint_bernard_60.png,zero_fg_or_bg_pixels,kept_with_zero_denom_guard,"fg_pixels=0, bg_pixels=187500, valid_pixels=187500"
+saint_bernard_78,dataset/raw/annotations/annotations/trimaps/saint_bernard_78.png,zero_fg_or_bg_pixels,kept_with_zero_denom_guard,"fg_pixels=0, bg_pixels=187500, valid_pixels=187500"
+staffordshire_bull_terrier_2,dataset/raw/images/images/staffordshire_bull_terrier_2.jpg,grayscale_image_converted,repaired_to_rgb,Single-channel grayscale image converted to 3-channel RGB
+staffordshire_bull_terrier_2,dataset/raw/annotations/annotations/trimaps/staffordshire_bull_terrier_2.png,zero_fg_or_bg_pixels,kept_with_zero_denom_guard,"fg_pixels=0, bg_pixels=141000, valid_pixels=141000"
+staffordshire_bull_terrier_2,dataset/raw/images/images/staffordshire_bull_terrier_2.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+staffordshire_bull_terrier_22,dataset/raw/images/images/staffordshire_bull_terrier_22.jpg,grayscale_image_converted,repaired_to_rgb,Single-channel grayscale image converted to 3-channel RGB
+staffordshire_bull_terrier_22,dataset/raw/annotations/annotations/trimaps/staffordshire_bull_terrier_22.png,zero_fg_or_bg_pixels,kept_with_zero_denom_guard,"fg_pixels=0, bg_pixels=182000, valid_pixels=182000"
+staffordshire_bull_terrier_22,dataset/raw/images/images/staffordshire_bull_terrier_22.jpg,outside_official_split,excluded_from_benchmark,Paired sample is not listed in trainval.txt or test.txt
+wheaten_terrier_195,dataset/raw/annotations/annotations/trimaps/wheaten_terrier_195.png,zero_fg_or_bg_pixels,kept_with_zero_denom_guard,"fg_pixels=0, bg_pixels=165000, valid_pixels=165000"
+Bombay_146,dataset/raw/images/images/Bombay_146.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_85926f03e0 with locked holdout sample
+British_Shorthair_160,dataset/raw/images/images/British_Shorthair_160.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_8cb47ce92a with locked holdout sample
+British_Shorthair_186,dataset/raw/images/images/British_Shorthair_186.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_13a7aae814 with locked holdout sample
+Egyptian_Mau_138,dataset/raw/images/images/Egyptian_Mau_138.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_52a0ce5929 with locked holdout sample
+german_shorthaired_150,dataset/raw/images/images/german_shorthaired_150.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_1ff10fb85d with locked holdout sample
+german_shorthaired_179,dataset/raw/images/images/german_shorthaired_179.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_64b6c7ff6a with locked holdout sample
+german_shorthaired_180,dataset/raw/images/images/german_shorthaired_180.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_4e02eebbca with locked holdout sample
+great_pyrenees_173,dataset/raw/images/images/great_pyrenees_173.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_a7ea62be3e with locked holdout sample
+japanese_chin_137,dataset/raw/images/images/japanese_chin_137.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_79b6bd597d with locked holdout sample
+japanese_chin_140,dataset/raw/images/images/japanese_chin_140.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_aacac7fafd with locked holdout sample
+japanese_chin_158,dataset/raw/images/images/japanese_chin_158.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_1e1b170aa2 with locked holdout sample
+japanese_chin_176,dataset/raw/images/images/japanese_chin_176.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_9ef0b3b6ed with locked holdout sample
+japanese_chin_187,dataset/raw/images/images/japanese_chin_187.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_ac78848139 with locked holdout sample
+japanese_chin_188,dataset/raw/images/images/japanese_chin_188.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_9b82b70a4c with locked holdout sample
+keeshond_140,dataset/raw/images/images/keeshond_140.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_660629ccaa with locked holdout sample
+keeshond_141,dataset/raw/images/images/keeshond_141.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_0515887aec with locked holdout sample
+keeshond_152,dataset/raw/images/images/keeshond_152.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_682e2e963f with locked holdout sample
+keeshond_175,dataset/raw/images/images/keeshond_175.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_570a96455d with locked holdout sample
+leonberger_187,dataset/raw/images/images/leonberger_187.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_602d105784 with locked holdout sample
+leonberger_189,dataset/raw/images/images/leonberger_189.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_299d56196e with locked holdout sample
+newfoundland_149,dataset/raw/images/images/newfoundland_149.jpg,cross_split_duplicate_leakage,excluded_from_trainval,Shares duplicate group grp_4840492099 with locked holdout sample

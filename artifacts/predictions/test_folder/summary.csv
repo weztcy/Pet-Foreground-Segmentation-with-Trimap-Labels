@@ -1,0 +1,5 @@
+input_path,status,error_message,width,height,foreground_pixels,total_pixels,foreground_ratio,mask_path,overlay_path,latency_ms
+outputs/artifacts/predictions/_test_inputs_mixed/corrupt_broken.jpg,error,Corrupt or unreadable image file,,,,,,,,
+outputs/artifacts/predictions/_test_inputs_mixed/notes.txt,error,Unsupported file format: '.txt',,,,,,,,
+outputs/artifacts/predictions/_test_inputs_mixed/sub_a/pet_sample.jpg,ok,,394.0,500.0,62629.0,197000.0,0.317914,outputs/artifacts/predictions/test_folder/pet_sample_mask.png,outputs/artifacts/predictions/test_folder/pet_sample_overlay.png,167.41
+outputs/artifacts/predictions/_test_inputs_mixed/sub_b/pet_sample.jpg,ok,,333.0,500.0,100110.0,166500.0,0.601261,outputs/artifacts/predictions/test_folder/pet_sample_0da66f_mask.png,outputs/artifacts/predictions/test_folder/pet_sample_0da66f_overlay.png,8.24

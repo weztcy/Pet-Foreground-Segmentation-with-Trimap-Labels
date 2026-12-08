@@ -1,0 +1,65 @@
+{
+  "selected_experiment": "variant",
+  "examples": [
+    {
+      "category": "Success (Cat)",
+      "image_id": "Abyssinian_210",
+      "species": "Cat",
+      "breed": "Abyssinian",
+      "iou": 1.0,
+      "dice": 1.0,
+      "fg_ratio": 0.4489,
+      "ignore_ratio": 0.1297
+    },
+    {
+      "category": "Success (Dog)",
+      "image_id": "american_bulldog_35",
+      "species": "Dog",
+      "breed": "american_bulldog",
+      "iou": 1.0,
+      "dice": 1.0,
+      "fg_ratio": 0.3315,
+      "ignore_ratio": 0.1327
+    },
+    {
+      "category": "Success (Fine Boundary / High Ignore)",
+      "image_id": "yorkshire_terrier_45",
+      "species": "Dog",
+      "breed": "yorkshire_terrier",
+      "iou": 1.0,
+      "dice": 1.0,
+      "fg_ratio": 0.6012,
+      "ignore_ratio": 0.2119
+    },
+    {
+      "category": "Failure (Small Pet / Scale)",
+      "image_id": "Sphynx_94",
+      "species": "Cat",
+      "breed": "Sphynx",
+      "iou": 0.273,
+      "dice": 0.4289,
+      "fg_ratio": 0.0465,
+      "ignore_ratio": 0.1122
+    },
+    {
+      "category": "Failure (Dog Clutter / Similarity)",
+      "image_id": "german_shorthaired_58",
+      "species": "Dog",
+      "breed": "german_shorthaired",
+      "iou": 0.3807,
+      "dice": 0.5514,
+      "fg_ratio": 0.0611,
+      "ignore_ratio": 0.1598
+    },
+    {
+      "category": "Anomaly (Inverted GT Trimap)",
+      "image_id": "Persian_273",
+      "species": "Cat",
+      "breed": "Persian",
+      "iou": 0.0,
+      "dice": 0.0,
+      "fg_ratio": 0.6009,
+      "ignore_ratio": 0.1749
+    }
+  ]
+}

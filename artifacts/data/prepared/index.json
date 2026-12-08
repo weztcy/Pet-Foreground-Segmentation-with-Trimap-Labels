@@ -1,0 +1,21 @@
+{
+  "splits_sha256": "69ce292826198790b38be76df3c56fe45d9afc9fd22009267096e5093b467174",
+  "count": 7324,
+  "split_counts": {
+    "holdout": 3668,
+    "train": 2923,
+    "validation": 733
+  },
+  "species_by_split": {
+    "Cat": {
+      "holdout": 1182,
+      "train": 917,
+      "validation": 264
+    },
+    "Dog": {
+      "holdout": 2486,
+      "train": 2006,
+      "validation": 469
+    }
+  }
+}

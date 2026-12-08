@@ -1,0 +1,73 @@
+{
+  "protocol": "outputs/artifacts/evaluation/protocol.json",
+  "results": {
+    "baseline": {
+      "phase": "holdout",
+      "split": "holdout",
+      "run_id": "baseline-01",
+      "experiment": "baseline",
+      "checkpoint_path": "outputs/artifacts/runs/baseline-01/best.pt",
+      "checkpoint_sha256": "afcfbacd0dd4665e91298f77b9c365d0e4d3a79a40a3274045e4ad6c99b43f12",
+      "checkpoint_epoch": 12,
+      "splits_sha256": "69ce292826198790b38be76df3c56fe45d9afc9fd22009267096e5093b467174",
+      "threshold": 0.5,
+      "is_selected_model": false,
+      "metrics": {
+        "threshold": 0.5,
+        "n_images": 3668,
+        "valid_iou_count": 3668,
+        "zero_iou_denom_count": 0,
+        "valid_dice_count": 3668,
+        "zero_dice_denom_count": 0,
+        "mean_iou": 0.9696105032011281,
+        "median_iou": 0.9951550187053262,
+        "mean_dice": 0.9815472743765423,
+        "median_dice": 0.9975716266403111,
+        "micro_precision": 0.9741994409771572,
+        "micro_recall": 0.9862203506731977,
+        "micro_iou": 0.9611170131791565,
+        "micro_dice": 0.9801730408947855,
+        "total_tp": 192770333,
+        "total_fp": 5105302,
+        "total_fn": 2693422,
+        "total_valid_pixels": 575008062,
+        "total_ignore_pixels": 79775660,
+        "mean_latency_ms": 4.216323882224645
+      }
+    },
+    "variant": {
+      "phase": "holdout",
+      "split": "holdout",
+      "run_id": "variant-01",
+      "experiment": "variant",
+      "checkpoint_path": "outputs/artifacts/runs/variant-01/best.pt",
+      "checkpoint_sha256": "30b1611a37c3870df1b328239e9d3bfb246da5a43f71bb4265f790fa97fa9f8c",
+      "checkpoint_epoch": 10,
+      "splits_sha256": "69ce292826198790b38be76df3c56fe45d9afc9fd22009267096e5093b467174",
+      "threshold": 0.6,
+      "is_selected_model": true,
+      "metrics": {
+        "threshold": 0.6,
+        "n_images": 3668,
+        "valid_iou_count": 3668,
+        "zero_iou_denom_count": 0,
+        "valid_dice_count": 3668,
+        "zero_dice_denom_count": 0,
+        "mean_iou": 0.9709484419717644,
+        "median_iou": 0.995360277989247,
+        "mean_dice": 0.982638435098291,
+        "median_dice": 0.9976747447252952,
+        "micro_precision": 0.9746887614852066,
+        "micro_recall": 0.9855434272200491,
+        "micro_iou": 0.9609497271965167,
+        "micro_dice": 0.9800860408291489,
+        "total_tp": 192638019,
+        "total_fp": 5002527,
+        "total_fn": 2825736,
+        "total_valid_pixels": 575008062,
+        "total_ignore_pixels": 79775660,
+        "mean_latency_ms": 4.16163358778626
+      }
+    }
+  }
+}

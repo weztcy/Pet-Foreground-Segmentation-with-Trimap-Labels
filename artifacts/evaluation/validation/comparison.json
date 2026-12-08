@@ -1,0 +1,43 @@
+{
+  "candidates": [
+    {
+      "run_id": "baseline-01",
+      "experiment": "baseline",
+      "checkpoint_path": "outputs/artifacts/runs/baseline-01/best.pt",
+      "checkpoint_sha256": "afcfbacd0dd4665e91298f77b9c365d0e4d3a79a40a3274045e4ad6c99b43f12",
+      "selected_threshold": 0.5,
+      "val_mean_iou": 0.9679799727373877,
+      "val_median_iou": 0.9930547882499645,
+      "val_mean_dice": 0.9810128609318943,
+      "val_micro_precision": 0.8664461880509716,
+      "val_micro_recall": 0.9860110740337534,
+      "val_mean_latency_ms": 4.43618826739427
+    },
+    {
+      "run_id": "variant-01",
+      "experiment": "variant",
+      "checkpoint_path": "outputs/artifacts/runs/variant-01/best.pt",
+      "checkpoint_sha256": "30b1611a37c3870df1b328239e9d3bfb246da5a43f71bb4265f790fa97fa9f8c",
+      "selected_threshold": 0.6,
+      "val_mean_iou": 0.9709763399165453,
+      "val_median_iou": 0.992283509574164,
+      "val_mean_dice": 0.9827174220023868,
+      "val_micro_precision": 0.8674097745697192,
+      "val_micro_recall": 0.9879527734165513,
+      "val_mean_latency_ms": 4.155010914051841
+    }
+  ],
+  "selected": {
+    "run_id": "variant-01",
+    "experiment": "variant",
+    "checkpoint_path": "outputs/artifacts/runs/variant-01/best.pt",
+    "checkpoint_sha256": "30b1611a37c3870df1b328239e9d3bfb246da5a43f71bb4265f790fa97fa9f8c",
+    "selected_threshold": 0.6,
+    "val_mean_iou": 0.9709763399165453,
+    "val_median_iou": 0.992283509574164,
+    "val_mean_dice": 0.9827174220023868,
+    "val_micro_precision": 0.8674097745697192,
+    "val_micro_recall": 0.9879527734165513,
+    "val_mean_latency_ms": 4.155010914051841
+  }
+}

@@ -1,0 +1,1895 @@
+{
+  "environment": {
+    "python_version": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "cpu_count": 48,
+    "ram_gb": 176.88,
+    "disk_free_gb": 233.92,
+    "torch_version": "2.14.1+cu130",
+    "opencv_version": "4.14.0",
+    "numpy_version": "2.4.6",
+    "gpu": {
+      "available": true,
+      "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "vram_bytes": 101974081536,
+      "vram_gb": 94.97,
+      "cuda_version": "13.0"
+    }
+  },
+  "raw_inventory": {
+    "appledouble_ignored_images": 0,
+    "appledouble_ignored_trimaps": 7390,
+    "non_jpg_files_in_images_dir": [
+      "dataset/raw/images/images/Abyssinian_100.mat",
+      "dataset/raw/images/images/Abyssinian_101.mat",
+      "dataset/raw/images/images/Abyssinian_102.mat"
+    ],
+    "non_png_files_in_trimaps_dir": [],
+    "valid_jpg_stems": 7390,
+    "valid_png_stems": 7390,
+    "paired_stems": 7390,
+    "duplicate_image_stems": {},
+    "duplicate_trimap_stems": {},
+    "only_images": [],
+    "only_trimaps": []
+  },
+  "official_lists": {
+    "list_txt_count": 7349,
+    "trainval_txt_count": 3680,
+    "test_txt_count": 3669,
+    "outside_official_split_count": 35
+  },
+  "validation_checks": {
+    "corrupt_or_bad_signature": [
+      "Abyssinian_34",
+      "Abyssinian_5",
+      "Egyptian_Mau_139",
+      "Egyptian_Mau_14",
+      "Egyptian_Mau_145",
+      "Egyptian_Mau_156",
+      "Egyptian_Mau_167",
+      "Egyptian_Mau_177",
+      "Egyptian_Mau_186",
+      "Egyptian_Mau_191"
+    ],
+    "dimension_mismatches": [],
+    "unexpected_mask_values": [],
+    "insufficient_valid_pixels": [],
+    "zero_fg_or_bg_samples": [
+      "Egyptian_Mau_129",
+      "Egyptian_Mau_162",
+      "Egyptian_Mau_165",
+      "Egyptian_Mau_196",
+      "Egyptian_Mau_20",
+      "Persian_259",
+      "japanese_chin_199",
+      "keeshond_7",
+      "leonberger_18",
+      "miniature_pinscher_14",
+      "saint_bernard_108",
+      "saint_bernard_15",
+      "saint_bernard_60",
+      "saint_bernard_78",
+      "staffordshire_bull_terrier_2",
+      "staffordshire_bull_terrier_22",
+      "wheaten_terrier_195"
+    ],
+    "grayscale_converted_count": 3,
+    "rgba_converted_count": 0,
+    "exif_non_default_count": 5,
+    "exif_non_default_samples": [
+      {
+        "image_id": "Abyssinian_17",
+        "exif_orientation": 0
+      },
+      {
+        "image_id": "Abyssinian_75",
+        "exif_orientation": 0
+      },
+      {
+        "image_id": "Bengal_201",
+        "exif_orientation": 0
+      },
+      {
+        "image_id": "Egyptian_Mau_10",
+        "exif_orientation": 0
+      },
+      {
+        "image_id": "Egyptian_Mau_183",
+        "exif_orientation": 0
+      }
+    ],
+    "mask_value_sets": {
+      "[1, 2, 3]": 7363,
+      "[2]": 17
+    }
+  },
+  "duplicate_and_leakage_review": {
+    "exact_sha256_pairs_count": 30,
+    "exact_sha256_pairs": [
+      {
+        "type": "exact_sha256",
+        "id_a": "Bombay_100",
+        "split_a": "trainval",
+        "id_b": "Bombay_11",
+        "split_b": "outside_official_split",
+        "sha256": "37f2541d158a409457ed7794dfdae7eed0bf22563c95558ef0ef1d8c02b800fc"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Bombay_100",
+        "split_a": "trainval",
+        "id_b": "Bombay_192",
+        "split_b": "outside_official_split",
+        "sha256": "37f2541d158a409457ed7794dfdae7eed0bf22563c95558ef0ef1d8c02b800fc"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Bombay_102",
+        "split_a": "trainval",
+        "id_b": "Bombay_203",
+        "split_b": "outside_official_split",
+        "sha256": "775ba1bf8a1e9e529b93179b2182fd1095e37c98ece334d099f2c4b6af8f25a3"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Bombay_109",
+        "split_a": "trainval",
+        "id_b": "Bombay_206",
+        "split_b": "outside_official_split",
+        "sha256": "695734f206c62b58fa63b823c0656527d1ade30919d7638aa4871c23fd3f9a72"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Bombay_118",
+        "split_a": "trainval",
+        "id_b": "Bombay_209",
+        "split_b": "outside_official_split",
+        "sha256": "c317385daca2d11a1b2f7a3718ff63018f535a51e589193b79c73ef8ef3e74ba"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Bombay_121",
+        "split_a": "trainval",
+        "id_b": "Bombay_210",
+        "split_b": "outside_official_split",
+        "sha256": "810d249f0fd401956b0b1f77fa34c58986bb498b0e35dacb44b77f775f33ea11"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Bombay_126",
+        "split_a": "trainval",
+        "id_b": "Bombay_220",
+        "split_b": "outside_official_split",
+        "sha256": "202ff6c31fee7bded854567a16216ce3a12a2f630960c04431f29942d96f3268"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Bombay_131",
+        "split_a": "trainval",
+        "id_b": "Bombay_217",
+        "split_b": "outside_official_split",
+        "sha256": "a202d2982419e7d7f9e8b2646c973a0489dbc795e7cc4b2ae8717d22198eb3d5"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Bombay_164",
+        "split_a": "trainval",
+        "id_b": "Bombay_189",
+        "split_b": "outside_official_split",
+        "sha256": "526eca325273902592a97e06f6ff7056b0911234d710616def631cfc70767496"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Bombay_185",
+        "split_a": "trainval",
+        "id_b": "Bombay_190",
+        "split_b": "outside_official_split",
+        "sha256": "3db964475a9855c40f9296745e4b9495d7669fe66f412c228391569ea893e6a6"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Bombay_193",
+        "split_a": "trainval",
+        "id_b": "Bombay_22",
+        "split_b": "outside_official_split",
+        "sha256": "de20c5234b25c3c71f0c8919994c575d7c2400ba7fe1a19aabed7d2b45352b5f"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Bombay_194",
+        "split_a": "trainval",
+        "id_b": "Bombay_32",
+        "split_b": "outside_official_split",
+        "sha256": "2c69d7a08979e5e5fec5158fd0c6fe76187bf88d8bfd35ce16bee5f68d562431"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Bombay_198",
+        "split_a": "trainval",
+        "id_b": "Bombay_69",
+        "split_b": "outside_official_split",
+        "sha256": "aa34a11de867f2efb73a8926308a3e38ebfdba6cdb7a9f90ea37bd713c57bf2d"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Bombay_200",
+        "split_a": "holdout",
+        "id_b": "Bombay_85",
+        "split_b": "outside_official_split",
+        "sha256": "6a740eee49cda586dec02c6f737e635633587a48e398caf38405757402e96dac"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Bombay_201",
+        "split_a": "holdout",
+        "id_b": "Bombay_92",
+        "split_b": "outside_official_split",
+        "sha256": "4d140eb6b94cf6552b8957669d638303643c83f2fd1cfe8a2c9188159fc4ffa2"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Bombay_202",
+        "split_a": "holdout",
+        "id_b": "Bombay_99",
+        "split_b": "outside_official_split",
+        "sha256": "eaaa830f992e017bb57aaa9643033c728897f2adc4ab2e1698c7096960b69b1d"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Egyptian_Mau_10",
+        "split_a": "trainval",
+        "id_b": "Egyptian_Mau_183",
+        "split_b": "outside_official_split",
+        "sha256": "2ff14024d08091ea72229cdcbb4ba386c9b10f4336bfe8bdb1c4d4757aef7599"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Egyptian_Mau_131",
+        "split_a": "trainval",
+        "id_b": "Egyptian_Mau_202",
+        "split_b": "outside_official_split",
+        "sha256": "e596ff29496c15186e6e61ae14e4f393ee9836a68e3102fcdb4de7f1147ea4de"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Egyptian_Mau_210",
+        "split_a": "holdout",
+        "id_b": "Egyptian_Mau_41",
+        "split_b": "outside_official_split",
+        "sha256": "3114e116b62af2bf18bb63a3f7b3df1cff609b219a3709c794bc8b531556f1f2"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "Egyptian_Mau_224",
+        "split_a": "holdout",
+        "id_b": "Egyptian_Mau_71",
+        "split_b": "outside_official_split",
+        "sha256": "c2fcb2a7c7a8113ab9fb1759d4c05e6093ae77b3a6b7f6974e686de745ecaff1"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "boxer_114",
+        "split_a": "trainval",
+        "id_b": "boxer_82",
+        "split_b": "outside_official_split",
+        "sha256": "699936fea3ad7ab41a3793e6a66f4620725990cdcfd356a790a84368462380f4"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "english_cocker_spaniel_151",
+        "split_a": "trainval",
+        "id_b": "english_cocker_spaniel_162",
+        "split_b": "outside_official_split",
+        "sha256": "2e0b444c16a1e068aeb6fc8e7bdb178fceb9f55c37ef916a08559550f7d4e30a"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "english_cocker_spaniel_152",
+        "split_a": "trainval",
+        "id_b": "english_cocker_spaniel_163",
+        "split_b": "outside_official_split",
+        "sha256": "564c7902eaa7420834295cf1eddf5e2c75f0f3c9cfcfad052d66149e722f778c"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "english_cocker_spaniel_154",
+        "split_a": "trainval",
+        "id_b": "english_cocker_spaniel_164",
+        "split_b": "outside_official_split",
+        "sha256": "6fdc1e930267f48b6bad5aea2e83446eb6c45d215555807d4448041141ada3cd"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "english_cocker_spaniel_176",
+        "split_a": "trainval",
+        "id_b": "english_cocker_spaniel_179",
+        "split_b": "outside_official_split",
+        "sha256": "b41bdb2ba0bfe327601b91a28d00ad3ca9470e1fd4d117f43bfafd1f380ff498"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "keeshond_54",
+        "split_a": "holdout",
+        "id_b": "keeshond_59",
+        "split_b": "outside_official_split",
+        "sha256": "60fadf8481e085cfbf3ecc4772f86ad0ba9680e083a672d16d174c252d4c1d96"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "newfoundland_137",
+        "split_a": "trainval",
+        "id_b": "newfoundland_153",
+        "split_b": "outside_official_split",
+        "sha256": "452ed5f70cebc99ee967c185fda46fb8d7f6965707a0bfc4f4c352f4ae409092"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "newfoundland_138",
+        "split_a": "trainval",
+        "id_b": "newfoundland_154",
+        "split_b": "outside_official_split",
+        "sha256": "acb2e9e2a4507192ddfef6299beba0ce614a7694f804769ef727763737406f25"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "newfoundland_139",
+        "split_a": "trainval",
+        "id_b": "newfoundland_155",
+        "split_b": "outside_official_split",
+        "sha256": "4d437c47153579b11fcdf9186007f1f6af6d7e648a25c09ee1bdcde584b8a4fb"
+      },
+      {
+        "type": "exact_sha256",
+        "id_a": "newfoundland_147",
+        "split_a": "trainval",
+        "id_b": "newfoundland_152",
+        "split_b": "outside_official_split",
+        "sha256": "101400af097a58067644945e9104c1e61eed1a6e7bfa1de90f4ab7f2370ff9f3"
+      }
+    ],
+    "near_duplicate_candidates_count": 41,
+    "near_duplicate_candidates": [
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "Abyssinian_11",
+        "split_a": "trainval",
+        "id_b": "Abyssinian_177",
+        "split_b": "trainval",
+        "hamming": 1,
+        "thumb_mae": 0.0081,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "Abyssinian_122",
+        "split_a": "trainval",
+        "id_b": "Abyssinian_172",
+        "split_b": "trainval",
+        "hamming": 2,
+        "thumb_mae": 0.00899,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "Abyssinian_24",
+        "split_a": "holdout",
+        "id_b": "Abyssinian_56",
+        "split_b": "holdout",
+        "hamming": 1,
+        "thumb_mae": 0.00516,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "Abyssinian_40",
+        "split_a": "holdout",
+        "id_b": "Abyssinian_63",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 0.00445,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "Birman_199",
+        "split_a": "holdout",
+        "id_b": "Birman_25",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 0.0004,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "Bombay_107",
+        "split_a": "trainval",
+        "id_b": "Bombay_132",
+        "split_b": "trainval",
+        "hamming": 1,
+        "thumb_mae": 0.00233,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "Bombay_107",
+        "split_a": "trainval",
+        "id_b": "Bombay_19",
+        "split_b": "trainval",
+        "hamming": 1,
+        "thumb_mae": 0.00233,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "Bombay_113",
+        "split_a": "trainval",
+        "id_b": "Bombay_157",
+        "split_b": "trainval",
+        "hamming": 2,
+        "thumb_mae": 0.01108,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "Bombay_114",
+        "split_a": "trainval",
+        "id_b": "Bombay_139",
+        "split_b": "trainval",
+        "hamming": 1,
+        "thumb_mae": 0.00114,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "Bombay_132",
+        "split_a": "trainval",
+        "id_b": "Bombay_19",
+        "split_b": "trainval",
+        "hamming": 0,
+        "thumb_mae": 0.00384,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "Bombay_136",
+        "split_a": "trainval",
+        "id_b": "Bombay_150",
+        "split_b": "trainval",
+        "hamming": 0,
+        "thumb_mae": 0.00056,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "Bombay_146",
+        "split_a": "trainval",
+        "id_b": "Bombay_82",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 0.00888,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "Bombay_38",
+        "split_a": "holdout",
+        "id_b": "Bombay_57",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 0.00038,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "Bombay_79",
+        "split_a": "holdout",
+        "id_b": "Bombay_97",
+        "split_b": "holdout",
+        "hamming": 1,
+        "thumb_mae": 0.00191,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "British_Shorthair_160",
+        "split_a": "trainval",
+        "id_b": "British_Shorthair_278",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 0.0001,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "British_Shorthair_186",
+        "split_a": "trainval",
+        "id_b": "British_Shorthair_271",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 0.02458,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "Egyptian_Mau_138",
+        "split_a": "trainval",
+        "id_b": "Egyptian_Mau_219",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 0.00018,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "Siamese_196",
+        "split_a": "trainval",
+        "id_b": "Siamese_203",
+        "split_b": "outside_official_split",
+        "hamming": 0,
+        "thumb_mae": 0.00017,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "boxer_162",
+        "split_a": "trainval",
+        "id_b": "boxer_172",
+        "split_b": "trainval",
+        "hamming": 0,
+        "thumb_mae": 0.03099,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "german_shorthaired_150",
+        "split_a": "trainval",
+        "id_b": "german_shorthaired_3",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 8e-05,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "german_shorthaired_179",
+        "split_a": "trainval",
+        "id_b": "german_shorthaired_19",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 8e-05,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "german_shorthaired_180",
+        "split_a": "trainval",
+        "id_b": "german_shorthaired_20",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 0.00013,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "great_pyrenees_173",
+        "split_a": "trainval",
+        "id_b": "great_pyrenees_89",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 8e-05,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "japanese_chin_137",
+        "split_a": "trainval",
+        "id_b": "japanese_chin_85",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 5e-05,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "japanese_chin_140",
+        "split_a": "trainval",
+        "id_b": "japanese_chin_88",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 0.00011,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "japanese_chin_158",
+        "split_a": "trainval",
+        "id_b": "japanese_chin_81",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 7e-05,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "japanese_chin_176",
+        "split_a": "trainval",
+        "id_b": "japanese_chin_20",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 6e-05,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "japanese_chin_187",
+        "split_a": "trainval",
+        "id_b": "japanese_chin_200",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 0.0001,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "japanese_chin_188",
+        "split_a": "trainval",
+        "id_b": "japanese_chin_78",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 8e-05,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "japanese_chin_194",
+        "split_a": "holdout",
+        "id_b": "japanese_chin_79",
+        "split_b": "holdout",
+        "hamming": 1,
+        "thumb_mae": 8e-05,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "keeshond_101",
+        "split_a": "trainval",
+        "id_b": "keeshond_162",
+        "split_b": "trainval",
+        "hamming": 0,
+        "thumb_mae": 0.0001,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "keeshond_103",
+        "split_a": "trainval",
+        "id_b": "keeshond_167",
+        "split_b": "trainval",
+        "hamming": 0,
+        "thumb_mae": 9e-05,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "keeshond_104",
+        "split_a": "trainval",
+        "id_b": "keeshond_170",
+        "split_b": "trainval",
+        "hamming": 0,
+        "thumb_mae": 7e-05,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "keeshond_140",
+        "split_a": "trainval",
+        "id_b": "keeshond_97",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 7e-05,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "keeshond_141",
+        "split_a": "trainval",
+        "id_b": "keeshond_47",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 8e-05,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "keeshond_152",
+        "split_a": "trainval",
+        "id_b": "keeshond_99",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 3e-05,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "keeshond_175",
+        "split_a": "trainval",
+        "id_b": "keeshond_27",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 7e-05,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "leonberger_1",
+        "split_a": "holdout",
+        "id_b": "leonberger_187",
+        "split_b": "trainval",
+        "hamming": 0,
+        "thumb_mae": 7e-05,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "leonberger_189",
+        "split_a": "trainval",
+        "id_b": "leonberger_2",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 0.00011,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "newfoundland_149",
+        "split_a": "trainval",
+        "id_b": "newfoundland_2",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 0.0001,
+        "grouped": true
+      },
+      {
+        "type": "near_duplicate_dhash",
+        "id_a": "scottish_terrier_78",
+        "split_a": "holdout",
+        "id_b": "scottish_terrier_94",
+        "split_b": "holdout",
+        "hamming": 0,
+        "thumb_mae": 0.04889,
+        "grouped": false
+      }
+    ],
+    "multi_member_groups_count": 67,
+    "multi_member_groups": [
+      {
+        "group_id": "grp_a1c16068a4",
+        "members": [
+          {
+            "image_id": "Abyssinian_11",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Abyssinian_177",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_c88a749119",
+        "members": [
+          {
+            "image_id": "Abyssinian_122",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Abyssinian_172",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_7fe00f8b77",
+        "members": [
+          {
+            "image_id": "Abyssinian_24",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Abyssinian_56",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_93ccfade8f",
+        "members": [
+          {
+            "image_id": "Abyssinian_40",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Abyssinian_63",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_6b908c0cda",
+        "members": [
+          {
+            "image_id": "Birman_199",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Birman_25",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_5b0d0750e7",
+        "members": [
+          {
+            "image_id": "Bombay_100",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_11",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_192",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_f35c7183da",
+        "members": [
+          {
+            "image_id": "Bombay_102",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_203",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_3cacd9ae90",
+        "members": [
+          {
+            "image_id": "Bombay_107",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_132",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_19",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_ed10f82bf0",
+        "members": [
+          {
+            "image_id": "Bombay_109",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_206",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_cf339a0f7b",
+        "members": [
+          {
+            "image_id": "Bombay_113",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_157",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_3af1f42c02",
+        "members": [
+          {
+            "image_id": "Bombay_114",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_139",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_a4908db7a3",
+        "members": [
+          {
+            "image_id": "Bombay_118",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_209",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_493b35060e",
+        "members": [
+          {
+            "image_id": "Bombay_121",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_210",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_18622e3877",
+        "members": [
+          {
+            "image_id": "Bombay_126",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_220",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_18e310bbdf",
+        "members": [
+          {
+            "image_id": "Bombay_131",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_217",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_5c0cabec29",
+        "members": [
+          {
+            "image_id": "Bombay_136",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_150",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_85926f03e0",
+        "members": [
+          {
+            "image_id": "Bombay_146",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "Bombay_82",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_efeea2d716",
+        "members": [
+          {
+            "image_id": "Bombay_164",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_189",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_b26375fa7e",
+        "members": [
+          {
+            "image_id": "Bombay_185",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_190",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_d408cbda89",
+        "members": [
+          {
+            "image_id": "Bombay_193",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_22",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_98e1f90ee7",
+        "members": [
+          {
+            "image_id": "Bombay_194",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_32",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_954018fa10",
+        "members": [
+          {
+            "image_id": "Bombay_198",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_69",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_498564835d",
+        "members": [
+          {
+            "image_id": "Bombay_200",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_85",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_9cd0b25570",
+        "members": [
+          {
+            "image_id": "Bombay_201",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_92",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_34a0b994eb",
+        "members": [
+          {
+            "image_id": "Bombay_202",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_99",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_096fc67c50",
+        "members": [
+          {
+            "image_id": "Bombay_38",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_57",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_ead0cad83c",
+        "members": [
+          {
+            "image_id": "Bombay_79",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Bombay_97",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_8cb47ce92a",
+        "members": [
+          {
+            "image_id": "British_Shorthair_160",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "British_Shorthair_278",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_13a7aae814",
+        "members": [
+          {
+            "image_id": "British_Shorthair_186",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "British_Shorthair_271",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_b48bc62f53",
+        "members": [
+          {
+            "image_id": "Egyptian_Mau_10",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Egyptian_Mau_183",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_ea2866180f",
+        "members": [
+          {
+            "image_id": "Egyptian_Mau_131",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Egyptian_Mau_202",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_52a0ce5929",
+        "members": [
+          {
+            "image_id": "Egyptian_Mau_138",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "Egyptian_Mau_219",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_268689f4a5",
+        "members": [
+          {
+            "image_id": "Egyptian_Mau_210",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Egyptian_Mau_41",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_de6bff9c39",
+        "members": [
+          {
+            "image_id": "Egyptian_Mau_224",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Egyptian_Mau_71",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_99d772a0f7",
+        "members": [
+          {
+            "image_id": "Siamese_196",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "Siamese_203",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_a57ae3b8c1",
+        "members": [
+          {
+            "image_id": "boxer_114",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "boxer_82",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_df11190921",
+        "members": [
+          {
+            "image_id": "boxer_162",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "boxer_172",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_556958bf01",
+        "members": [
+          {
+            "image_id": "english_cocker_spaniel_151",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "english_cocker_spaniel_162",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_735d4d9bdb",
+        "members": [
+          {
+            "image_id": "english_cocker_spaniel_152",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "english_cocker_spaniel_163",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_c8868e304e",
+        "members": [
+          {
+            "image_id": "english_cocker_spaniel_154",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "english_cocker_spaniel_164",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_d327288b04",
+        "members": [
+          {
+            "image_id": "english_cocker_spaniel_176",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "english_cocker_spaniel_179",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_1ff10fb85d",
+        "members": [
+          {
+            "image_id": "german_shorthaired_150",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "german_shorthaired_3",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_64b6c7ff6a",
+        "members": [
+          {
+            "image_id": "german_shorthaired_179",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "german_shorthaired_19",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_4e02eebbca",
+        "members": [
+          {
+            "image_id": "german_shorthaired_180",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "german_shorthaired_20",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_a7ea62be3e",
+        "members": [
+          {
+            "image_id": "great_pyrenees_173",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "great_pyrenees_89",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_79b6bd597d",
+        "members": [
+          {
+            "image_id": "japanese_chin_137",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "japanese_chin_85",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_aacac7fafd",
+        "members": [
+          {
+            "image_id": "japanese_chin_140",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "japanese_chin_88",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_1e1b170aa2",
+        "members": [
+          {
+            "image_id": "japanese_chin_158",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "japanese_chin_81",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_9ef0b3b6ed",
+        "members": [
+          {
+            "image_id": "japanese_chin_176",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "japanese_chin_20",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_ac78848139",
+        "members": [
+          {
+            "image_id": "japanese_chin_187",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "japanese_chin_200",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_9b82b70a4c",
+        "members": [
+          {
+            "image_id": "japanese_chin_188",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "japanese_chin_78",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_bd6ea0bf3d",
+        "members": [
+          {
+            "image_id": "japanese_chin_194",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "japanese_chin_79",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_9008389827",
+        "members": [
+          {
+            "image_id": "keeshond_101",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "keeshond_162",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_c6ec50328b",
+        "members": [
+          {
+            "image_id": "keeshond_103",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "keeshond_167",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_23e1f003a9",
+        "members": [
+          {
+            "image_id": "keeshond_104",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "keeshond_170",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_660629ccaa",
+        "members": [
+          {
+            "image_id": "keeshond_140",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "keeshond_97",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_0515887aec",
+        "members": [
+          {
+            "image_id": "keeshond_141",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "keeshond_47",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_682e2e963f",
+        "members": [
+          {
+            "image_id": "keeshond_152",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "keeshond_99",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_570a96455d",
+        "members": [
+          {
+            "image_id": "keeshond_175",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "keeshond_27",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_838fae3594",
+        "members": [
+          {
+            "image_id": "keeshond_54",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "keeshond_59",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_602d105784",
+        "members": [
+          {
+            "image_id": "leonberger_1",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "leonberger_187",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          }
+        ]
+      },
+      {
+        "group_id": "grp_299d56196e",
+        "members": [
+          {
+            "image_id": "leonberger_189",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "leonberger_2",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_0cd3fbf53d",
+        "members": [
+          {
+            "image_id": "newfoundland_137",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "newfoundland_153",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_d5c1a1a20b",
+        "members": [
+          {
+            "image_id": "newfoundland_138",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "newfoundland_154",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_34d35d15e7",
+        "members": [
+          {
+            "image_id": "newfoundland_139",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "newfoundland_155",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_6a04e9f0a7",
+        "members": [
+          {
+            "image_id": "newfoundland_147",
+            "official_split": "trainval",
+            "leakage_excluded": false
+          },
+          {
+            "image_id": "newfoundland_152",
+            "official_split": "outside_official_split",
+            "leakage_excluded": false
+          }
+        ]
+      },
+      {
+        "group_id": "grp_4840492099",
+        "members": [
+          {
+            "image_id": "newfoundland_149",
+            "official_split": "trainval",
+            "leakage_excluded": true
+          },
+          {
+            "image_id": "newfoundland_2",
+            "official_split": "holdout",
+            "leakage_excluded": false
+          }
+        ]
+      }
+    ],
+    "leakage_exclusions_from_trainval": [
+      "Bombay_146",
+      "British_Shorthair_160",
+      "British_Shorthair_186",
+      "Egyptian_Mau_138",
+      "german_shorthaired_150",
+      "german_shorthaired_179",
+      "german_shorthaired_180",
+      "great_pyrenees_173",
+      "japanese_chin_137",
+      "japanese_chin_140",
+      "japanese_chin_158",
+      "japanese_chin_176",
+      "japanese_chin_187",
+      "japanese_chin_188",
+      "keeshond_140",
+      "keeshond_141",
+      "keeshond_152",
+      "keeshond_175",
+      "leonberger_187",
+      "leonberger_189",
+      "newfoundland_149"
+    ]
+  },
+  "official_distribution": {
+    "split_counts": {
+      "trainval": 3677,
+      "holdout": 3668,
+      "outside_official_split": 35
+    },
+    "species_counts": {
+      "Cat": 2367,
+      "Dog": 4978
+    },
+    "breed_count": 37,
+    "breed_counts": {
+      "Abyssinian": 197,
+      "Bengal": 200,
+      "Birman": 200,
+      "Bombay": 184,
+      "British_Shorthair": 200,
+      "Egyptian_Mau": 187,
+      "Maine_Coon": 200,
+      "Persian": 200,
+      "Ragdoll": 200,
+      "Russian_Blue": 200,
+      "Siamese": 199,
+      "Sphynx": 200,
+      "american_bulldog": 200,
+      "american_pit_bull_terrier": 200,
+      "basset_hound": 200,
+      "beagle": 200,
+      "boxer": 199,
+      "chihuahua": 200,
+      "english_cocker_spaniel": 196,
+      "english_setter": 200,
+      "german_shorthaired": 200,
+      "great_pyrenees": 200,
+      "havanese": 200,
+      "japanese_chin": 200,
+      "keeshond": 199,
+      "leonberger": 200,
+      "miniature_pinscher": 200,
+      "newfoundland": 196,
+      "pomeranian": 200,
+      "pug": 200,
+      "saint_bernard": 200,
+      "samoyed": 200,
+      "scottish_terrier": 199,
+      "shiba_inu": 200,
+      "staffordshire_bull_terrier": 189,
+      "wheaten_terrier": 200,
+      "yorkshire_terrier": 200
+    }
+  },
+  "geometric_transform_check": [
+    {
+      "orientation": "portrait",
+      "image_id": "Abyssinian_10",
+      "orig_shape": [
+        500,
+        375
+      ],
+      "padded_shape": [
+        384,
+        384
+      ],
+      "unpadded_shape": [
+        500,
+        375
+      ],
+      "padding_filled_with_255": true,
+      "shape_roundtrip_ok": true
+    },
+    {
+      "orientation": "landscape",
+      "image_id": "Abyssinian_1",
+      "orig_shape": [
+        400,
+        600
+      ],
+      "padded_shape": [
+        384,
+        384
+      ],
+      "unpadded_shape": [
+        400,
+        600
+      ],
+      "padding_filled_with_255": true,
+      "shape_roundtrip_ok": true
+    }
+  ]
+}

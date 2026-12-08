@@ -1,0 +1,56 @@
+{
+  "seed": 42,
+  "val_ratio": 0.2,
+  "splits_csv": "outputs/artifacts/data/splits.csv",
+  "splits_sha256": "69ce292826198790b38be76df3c56fe45d9afc9fd22009267096e5093b467174",
+  "total_benchmark_samples": 7324,
+  "split_counts": {
+    "holdout": 3668,
+    "train": 2923,
+    "validation": 733
+  },
+  "species_by_split": {
+    "holdout": {
+      "Cat": 1182,
+      "Dog": 2486
+    },
+    "train": {
+      "Cat": 917,
+      "Dog": 2006
+    },
+    "validation": {
+      "Cat": 264,
+      "Dog": 469
+    }
+  },
+  "unique_groups_per_split": {
+    "holdout": 3662,
+    "train": 2916,
+    "validation": 729
+  },
+  "group_overlap_across_splits": 0,
+  "excluded_outside_official_split": 35,
+  "excluded_leakage_from_trainval": [
+    "Bombay_146",
+    "British_Shorthair_160",
+    "British_Shorthair_186",
+    "Egyptian_Mau_138",
+    "german_shorthaired_150",
+    "german_shorthaired_179",
+    "german_shorthaired_180",
+    "great_pyrenees_173",
+    "japanese_chin_137",
+    "japanese_chin_140",
+    "japanese_chin_158",
+    "japanese_chin_176",
+    "japanese_chin_187",
+    "japanese_chin_188",
+    "keeshond_140",
+    "keeshond_141",
+    "keeshond_152",
+    "keeshond_175",
+    "leonberger_187",
+    "leonberger_189",
+    "newfoundland_149"
+  ]
+}

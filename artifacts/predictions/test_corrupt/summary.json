@@ -1,0 +1,18 @@
+{
+  "protocol": "outputs/artifacts/evaluation/protocol.json",
+  "results": [
+    {
+      "input_path": "outputs/artifacts/predictions/_test_inputs_mixed/corrupt_broken.jpg",
+      "status": "error",
+      "error_message": "Corrupt or unreadable image file",
+      "width": null,
+      "height": null,
+      "foreground_pixels": null,
+      "total_pixels": null,
+      "foreground_ratio": null,
+      "mask_path": "",
+      "overlay_path": "",
+      "latency_ms": null
+    }
+  ]
+}

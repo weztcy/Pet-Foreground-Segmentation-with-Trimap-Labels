@@ -1,0 +1,57 @@
+{
+  "protocol": "outputs/artifacts/evaluation/protocol.json",
+  "results": [
+    {
+      "input_path": "outputs/artifacts/predictions/_test_inputs_mixed/corrupt_broken.jpg",
+      "status": "error",
+      "error_message": "Corrupt or unreadable image file",
+      "width": null,
+      "height": null,
+      "foreground_pixels": null,
+      "total_pixels": null,
+      "foreground_ratio": null,
+      "mask_path": "",
+      "overlay_path": "",
+      "latency_ms": null
+    },
+    {
+      "input_path": "outputs/artifacts/predictions/_test_inputs_mixed/notes.txt",
+      "status": "error",
+      "error_message": "Unsupported file format: '.txt'",
+      "width": null,
+      "height": null,
+      "foreground_pixels": null,
+      "total_pixels": null,
+      "foreground_ratio": null,
+      "mask_path": "",
+      "overlay_path": "",
+      "latency_ms": null
+    },
+    {
+      "input_path": "outputs/artifacts/predictions/_test_inputs_mixed/sub_a/pet_sample.jpg",
+      "status": "ok",
+      "error_message": "",
+      "width": 394,
+      "height": 500,
+      "foreground_pixels": 62629,
+      "total_pixels": 197000,
+      "foreground_ratio": 0.317914,
+      "mask_path": "outputs/artifacts/predictions/test_folder/pet_sample_mask.png",
+      "overlay_path": "outputs/artifacts/predictions/test_folder/pet_sample_overlay.png",
+      "latency_ms": 167.41
+    },
+    {
+      "input_path": "outputs/artifacts/predictions/_test_inputs_mixed/sub_b/pet_sample.jpg",
+      "status": "ok",
+      "error_message": "",
+      "width": 333,
+      "height": 500,
+      "foreground_pixels": 100110,
+      "total_pixels": 166500,
+      "foreground_ratio": 0.601261,
+      "mask_path": "outputs/artifacts/predictions/test_folder/pet_sample_0da66f_mask.png",
+      "overlay_path": "outputs/artifacts/predictions/test_folder/pet_sample_0da66f_overlay.png",
+      "latency_ms": 8.24
+    }
+  ]
+}

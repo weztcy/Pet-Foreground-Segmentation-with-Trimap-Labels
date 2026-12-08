@@ -1,0 +1,2 @@
+input_path,status,error_message,width,height,foreground_pixels,total_pixels,foreground_ratio,mask_path,overlay_path,latency_ms
+dataset/raw/images/images/Abyssinian_100.jpg,ok,,394,500,0,197000,0.0,outputs/artifacts/predictions/test_empty/Abyssinian_100_mask.png,outputs/artifacts/predictions/test_empty/Abyssinian_100_overlay.png,164.47

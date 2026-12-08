@@ -1,0 +1,33 @@
+{
+  "phase": "validation",
+  "split": "validation",
+  "run_id": "baseline-01",
+  "experiment": "baseline",
+  "checkpoint_path": "outputs/artifacts/runs/baseline-01/best.pt",
+  "checkpoint_sha256": "afcfbacd0dd4665e91298f77b9c365d0e4d3a79a40a3274045e4ad6c99b43f12",
+  "checkpoint_epoch": 12,
+  "splits_sha256": "69ce292826198790b38be76df3c56fe45d9afc9fd22009267096e5093b467174",
+  "selected_threshold": 0.5,
+  "metrics": {
+    "threshold": 0.5,
+    "n_images": 733,
+    "valid_iou_count": 733,
+    "zero_iou_denom_count": 0,
+    "valid_dice_count": 733,
+    "zero_dice_denom_count": 0,
+    "mean_iou": 0.9679799727373877,
+    "median_iou": 0.9930547882499645,
+    "mean_dice": 0.9810128609318943,
+    "median_dice": 0.9965152931113681,
+    "micro_precision": 0.8664461880509716,
+    "micro_recall": 0.9860110740337534,
+    "micro_iou": 0.8559246385527407,
+    "micro_dice": 0.9223700367706686,
+    "total_tp": 35558261,
+    "total_fp": 5480942,
+    "total_fn": 504479,
+    "total_valid_pixels": 118709084,
+    "total_ignore_pixels": 13995293,
+    "mean_latency_ms": 4.43618826739427
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "trimap_remap_3_values": "passed",
+  "resize_pad_roundtrip_portrait": "passed",
+  "resize_pad_roundtrip_landscape": "passed",
+  "all_ignore_and_mixed_finite_ce": "passed",
+  "all_ignore_and_mixed_finite_ce_dice": "passed"
+}

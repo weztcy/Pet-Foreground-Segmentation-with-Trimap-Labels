@@ -1,0 +1,106 @@
+project:
+  name: "Pet Foreground Segmentation with Trimap Labels"
+  seed: 42
+  deterministic: true
+
+paths:
+  raw_images_dir: "dataset/raw/images/images"
+  raw_trimaps_dir: "dataset/raw/annotations/annotations/trimaps"
+  annotations_dir: "dataset/raw/annotations/annotations"
+  list_file: "dataset/raw/annotations/annotations/list.txt"
+  trainval_file: "dataset/raw/annotations/annotations/trainval.txt"
+  test_file: "dataset/raw/annotations/annotations/test.txt"
+  manifests_dir: "dataset/manifests"
+  audit_json: "outputs/artifacts/data/audit.json"
+  issues_csv: "outputs/artifacts/data/issues.csv"
+  splits_csv: "outputs/artifacts/data/splits.csv"
+  prepared_dir: "outputs/artifacts/data/prepared"
+  prepared_masks_dir: "outputs/artifacts/data/prepared/masks"
+  prepare_summary_json: "outputs/artifacts/data/prepare_summary.json"
+  runs_dir: "outputs/artifacts/runs"
+  evaluation_dir: "outputs/artifacts/evaluation"
+  protocol_json: "outputs/artifacts/evaluation/protocol.json"
+  predictions_dir: "outputs/artifacts/predictions"
+  visualizations_dir: "outputs/visualizations"
+
+data:
+  ignore_prefix: "._"
+  raw_label_map:
+    foreground: 1
+    background: 2
+    ignore: 3
+  train_label_map:
+    background: 0
+    foreground: 1
+    ignore: 255
+  ignore_index: 255
+  min_valid_pixels: 100
+  dhash_hamming_threshold: 2
+  val_ratio: 0.20
+
+preprocessing:
+  input_size: 384
+  aspect_preserving_pad: true
+  image_pad_value: [0, 0, 0]
+  mask_pad_value: 255
+  imagenet_mean: [0.485, 0.456, 0.406]
+  imagenet_std: [0.229, 0.224, 0.225]
+  train_augmentation:
+    horizontal_flip_prob: 0.5
+    brightness_contrast_prob: 0.35
+    brightness_limit: 0.12
+    contrast_limit: 0.12
+    scale_shift_prob: 0.30
+    scale_range: [0.90, 1.10]
+
+model:
+  architecture: "resnet34_unet"
+  encoder: "resnet34"
+  pretrained_weights: "ResNet34_Weights.IMAGENET1K_V1"
+  weights_license: "BSD-3-Clause (torchvision) / ImageNet-1K research weights"
+  num_classes: 2
+  decoder_channels: [256, 128, 64, 32]
+
+training:
+  epochs: 12
+  batch_size: 16
+  num_workers: 2
+  amp: true
+  optimizer: "AdamW"
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  scheduler: "CosineAnnealingLR"
+  min_lr: 0.000001
+  early_stopping_patience: 6
+  selection_metric: "val_mean_iou"
+  epoch_eval_threshold: 0.50
+  smoke_test:
+    train_samples: 16
+    val_samples: 8
+    epochs: 2
+    batch_size: 4
+
+experiments:
+  baseline:
+    description: "ResNet-34 U-Net with CrossEntropyLoss (ignore_index=255)"
+    loss: "ce"
+    ce_weight: 1.0
+    dice_weight: 0.0
+  variant:
+    description: "ResNet-34 U-Net with CrossEntropyLoss (ignore_index=255) + Foreground Dice Loss on valid pixels"
+    loss: "ce_dice"
+    ce_weight: 1.0
+    dice_weight: 1.0
+
+evaluation:
+  threshold_sweep:
+    start: 0.30
+    end: 0.70
+    step: 0.05
+  tie_breaker:
+    - "closest_threshold_to_0.50"
+    - "lower_latency_ms"
+  postprocess:
+    morph_close_kernel: 0
+    morph_open_kernel: 0
+  evaluator_version: "1.0.0"

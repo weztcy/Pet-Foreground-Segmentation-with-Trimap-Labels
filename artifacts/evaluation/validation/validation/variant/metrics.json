@@ -1,0 +1,33 @@
+{
+  "phase": "validation",
+  "split": "validation",
+  "run_id": "variant-01",
+  "experiment": "variant",
+  "checkpoint_path": "outputs/artifacts/runs/variant-01/best.pt",
+  "checkpoint_sha256": "30b1611a37c3870df1b328239e9d3bfb246da5a43f71bb4265f790fa97fa9f8c",
+  "checkpoint_epoch": 10,
+  "splits_sha256": "69ce292826198790b38be76df3c56fe45d9afc9fd22009267096e5093b467174",
+  "selected_threshold": 0.6,
+  "metrics": {
+    "threshold": 0.6,
+    "n_images": 733,
+    "valid_iou_count": 733,
+    "zero_iou_denom_count": 0,
+    "valid_dice_count": 733,
+    "zero_dice_denom_count": 0,
+    "mean_iou": 0.9709763399165453,
+    "median_iou": 0.992283509574164,
+    "mean_dice": 0.9827174220023868,
+    "median_dice": 0.9961268110744513,
+    "micro_precision": 0.8674097745697192,
+    "micro_recall": 0.9879527734165513,
+    "micro_iou": 0.858330942675379,
+    "micro_dice": 0.9237654316186197,
+    "total_tp": 35628284,
+    "total_fp": 5446056,
+    "total_fn": 434456,
+    "total_valid_pixels": 118709084,
+    "total_ignore_pixels": 13995293,
+    "mean_latency_ms": 4.155010914051841
+  }
+}
